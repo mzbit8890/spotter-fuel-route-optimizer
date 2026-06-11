@@ -39,15 +39,18 @@
       }
     },
     {
-      "name": "Optimize Route - New York to Miami",
+      "name": "Invalid Route - Non-USA Location",
       "request": {
         "method": "POST",
         "header": [
-          {"key": "Content-Type", "value": "application/json"}
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"start_location\": \"New York, NY\",\n  \"finish_location\": \"Miami, FL\"\n}"
+          "raw": "{\n  \"start_location\": \"London, UK\",\n  \"finish_location\": \"Dallas, TX\"\n}"
         },
         "url": {
           "raw": "http://localhost:8000/api/v1/routes/optimize/",
